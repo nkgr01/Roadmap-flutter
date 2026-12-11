@@ -398,7 +398,7 @@
     </nav>
   </section>
 
-  <!-- ================= 01 — EN 60 SECONDES ================= -->
+  <!-- ================= 01 - EN 60 SECONDES ================= -->
   <section id="flutter-60s">
     <div class="sec-head reveal"><span class="num">01</span><h2>Flutter en 60 secondes</h2></div>
     <p class="sec-sub reveal">
@@ -409,17 +409,17 @@
     <div class="card reveal reveal-scale">
       <dl class="kv">
         <dt>Version stable</dt>
-        <dd><strong>Flutter 3.47.8</strong> (23 oct. 2026) · canal <code>stable</code> — embarque <strong>Dart 3.13.7</strong></dd>
+        <dd><strong>Flutter 3.47.8</strong> (23 oct. 2026) · canal <code>stable</code> - embarque <strong>Dart 3.13.7</strong></dd>
         <dt>Langage</dt>
-        <dd>Dart — typé statiquement, null safety par défaut, compilation native AOT et web via JS/Wasm</dd>
+        <dd>Dart - typé statiquement, null safety par défaut, compilation native AOT et web via JS/Wasm</dd>
         <dt>Rendu</dt>
-        <dd><strong>Impeller</strong> — devenu le moteur par défaut sur macOS, Windows et Linux. Rendu GPU direct, pas de<i>shaders</i> Skia</dd>
+        <dd><strong>Impeller</strong> - devenu le moteur par défaut sur macOS, Windows et Linux. Rendu GPU direct, pas de<i>shaders</i> Skia</dd>
         <dt>Plateformes</dt>
-        <dd>Android · iOS · Web · Windows · macOS · Linux — <strong>une seule base de code</strong></dd>
+        <dd>Android · iOS · Web · Windows · macOS · Linux - <strong>une seule base de code</strong></dd>
         <dt>Hot Reload</dt>
         <dd>Injection de code à chaud en <strong>&lt; 1 seconde</strong> : le state est conservé, l'UI se redessine seule</dd>
         <dt>Paquets</dt>
-        <dd><a href="https://pub.dev" target="_blank" rel="noopener">pub.dev</a> — le registre officiel de packages, intégré à la CLI (<code>flutter pub add</code>)</dd>
+        <dd><a href="https://pub.dev" target="_blank" rel="noopener">pub.dev</a> - le registre officiel de packages, intégré à la CLI (<code>flutter pub add</code>)</dd>
         <dt>Code natif</dt>
         <dd>Le <i>hot reload</i> ne marche qu'avec du code Dart. Un plugin natif (Swift/Kotlin) impose un rebuild complet</dd>
       </dl>
@@ -448,7 +448,7 @@
     </div>
   </section>
 
-  <!-- ================= 02 — MODÈLE MENTAL ================= -->
+  <!-- ================= 02 - MODÈLE MENTAL ================= -->
   <section id="modele-mental">
     <div class="sec-head reveal"><span class="num">02</span><h2>Le modèle mental : de ton code aux pixels</h2></div>
     <p class="sec-sub reveal">
@@ -526,20 +526,20 @@
           <text x="400" y="383" font-family="Outfit,sans-serif" font-size="12.5" fill="#3a4256">pour le GPU.</text>
         </svg>
       </div>
-      <figcaption>Le pipeline de rendu Flutter — et la boucle de reconstruction déclenchée par <code>setState()</code>.</figcaption>
+      <figcaption>Le pipeline de rendu Flutter - et la boucle de reconstruction déclenchée par <code>setState()</code>.</figcaption>
     </figure>
 
     <div class="note reveal">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
       <p><strong>Le point crucial :</strong> un widget est <strong>immuable</strong>. Tu ne modifies
-      jamais un widget — tu en crées un nouveau. Flutter compare l'ancien et le nouveau
+      jamais un widget - tu en crées un nouveau. Flutter compare l'ancien et le nouveau
       <i>element</i> pour décider quoi repeindre. C'est pour ça que « changer une variable »
       en Dart ne change <strong>rien</strong> à l'écran : il faut passer par <code>setState()</code>,
       <code>ValueNotifier</code> ou un gestionnaire d'état.</p>
     </div>
   </section>
 
-  <!-- ================= 03 — GLOSSAIRE ================= -->
+  <!-- ================= 03 - GLOSSAIRE ================= -->
   <section id="definitions">
     <div class="sec-head reveal"><span class="num">03</span><h2>Les définitions techniques</h2></div>
     <p class="sec-sub reveal">
@@ -573,7 +573,7 @@
     </dl>
   </section>
 
-  <!-- ================= 04 — LA CHAÎNE ================= -->
+  <!-- ================= 04 - LA CHAÎNE ================= -->
   <section id="chaine">
     <div class="sec-head reveal"><span class="num">04</span><h2>La chaîne en 7 étapes</h2></div>
     <p class="sec-sub reveal">
@@ -588,7 +588,7 @@
       <li class="reveal">
         <div class="step">
           <div class="step-head">
-            <h3>Étape 1 — D'abord le langage Dart</h3>
+            <h3>Étape 1 - D'abord le langage Dart</h3>
             <span class="chip">~30 h</span>
           </div>
           <ul class="goals">
@@ -602,15 +602,15 @@
           <div class="res">
             <a href="https://dart.dev/language" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Dart — le langage (officiel)
+              Dart - le langage (officiel)
             </a>
             <a href="https://dart.dev/tutorials/dart-first-steps" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Dart — tutoriel interactif
+              Dart - tutoriel interactif
             </a>
             <a href="https://www.youtube.com/watch?v=C80JFSdIlAQ" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
-              Dart en 10 min — Technovore <span class="tag">FR · 10 min</span>
+              Dart en 10 min - Technovore <span class="tag">FR · 10 min</span>
             </a>
             <a href="https://github.com/mohameden19961/dart-zero-to-expert-fr" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
@@ -619,7 +619,7 @@
           </div>
           <div class="jalon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <p><strong>Jalon 1 —</strong> un script Dart en ligne de commande qui lit un JSON, le transforme et affiche un résultat. Tu écris des classes avec des constructeurs nommés sans hésiter.</p>
+            <p><strong>Jalon 1 -</strong> un script Dart en ligne de commande qui lit un JSON, le transforme et affiche un résultat. Tu écris des classes avec des constructeurs nommés sans hésiter.</p>
           </div>
         </div>
       </li>
@@ -628,7 +628,7 @@
       <li class="reveal">
         <div class="step">
           <div class="step-head">
-            <h3>Étape 2 — L'environnement et les premiers widgets</h3>
+            <h3>Étape 2 - L'environnement et les premiers widgets</h3>
             <span class="chip">~15 h</span>
           </div>
           <ul class="goals">
@@ -650,7 +650,7 @@
             </a>
             <a href="https://www.youtube.com/watch?v=IK_oPkmQFSw" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
-              App mobile de A à Z — Ralph Développeur <span class="tag">FR · 15 min</span>
+              App mobile de A à Z - Ralph Développeur <span class="tag">FR · 15 min</span>
             </a>
             <a href="https://docs.flutter.dev/codelabs" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
@@ -659,7 +659,7 @@
           </div>
           <div class="jalon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <p><strong>Jalon 2 —</strong> une app qui s'affiche sur <strong>Android, iOS et le web</strong> avec le même code, et qui tourne en <code>flutter run -d chrome</code> sans configuration.</p>
+            <p><strong>Jalon 2 -</strong> une app qui s'affiche sur <strong>Android, iOS et le web</strong> avec le même code, et qui tourne en <code>flutter run -d chrome</code> sans configuration.</p>
           </div>
         </div>
       </li>
@@ -668,7 +668,7 @@
       <li class="reveal">
         <div class="step">
           <div class="step-head">
-            <h3>Étape 3 — La mise en page et la navigation</h3>
+            <h3>Étape 3 - La mise en page et la navigation</h3>
             <span class="chip">~25 h</span>
           </div>
           <ul class="goals">
@@ -682,24 +682,24 @@
           <div class="res">
             <a href="https://docs.flutter.dev/ui/layout" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Layout — la référence
+              Layout - la référence
             </a>
             <a href="https://www.youtube.com/watch?v=yY_d7UtpRvE" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
-              ListView + navigation — Technovore <span class="tag">FR · 17 min</span>
+              ListView + navigation - Technovore <span class="tag">FR · 17 min</span>
             </a>
             <a href="https://docs.flutter.dev/cookbook/navigation" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Cookbook — navigation
+              Cookbook - navigation
             </a>
             <a href="https://docs.flutter.dev/cookbook/forms/validation" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Cookbook — validation de formulaires
+              Cookbook - validation de formulaires
             </a>
           </div>
           <div class="jalon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <p><strong>Jalon 3 —</strong> une app à 3 écrans avec navigation, une liste de 100 éléments qui scroll fluide, et un formulaire validé. Tu sais expliquer un <i>overflow</i> sans chercher sur Google.</p>
+            <p><strong>Jalon 3 -</strong> une app à 3 écrans avec navigation, une liste de 100 éléments qui scroll fluide, et un formulaire validé. Tu sais expliquer un <i>overflow</i> sans chercher sur Google.</p>
           </div>
         </div>
       </li>
@@ -708,12 +708,12 @@
       <li class="reveal">
         <div class="step">
           <div class="step-head">
-            <h3>Étape 4 — L'état : le cœur de Flutter</h3>
+            <h3>Étape 4 - L'état : le cœur de Flutter</h3>
             <span class="chip">~30 h</span>
           </div>
           <ul class="goals">
             <li>Comprendre <code>setState</code>, <code>initState</code>, <code>didChangeDependencies</code>, <code>dispose</code>.</li>
-            <li>Le <strong>cycle de vie</strong> d'un <code>State</code> — et pourquoi <code>dispose()</code> n'est pas optionnel.</li>
+            <li>Le <strong>cycle de vie</strong> d'un <code>State</code> - et pourquoi <code>dispose()</code> n'est pas optionnel.</li>
             <li>Passer de <code>setState</code> à <code>ChangeNotifier</code> + <code>provider</code>.</li>
             <li>Choisir son approche : <strong>Riverpod</strong> ou <strong>BLoC</strong> (voir le comparatif plus bas).</li>
             <li>Extraire la logique métier hors des widgets (pattern <i>ViewModel</i>).</li>
@@ -726,20 +726,20 @@
             </a>
             <a href="https://riverpod.dev/" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Riverpod — documentation
+              Riverpod - documentation
             </a>
             <a href="https://bloclibrary.dev/" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              BLoC — documentation
+              BLoC - documentation
             </a>
             <a href="https://docs.flutter.dev/app-architecture/ui-layer" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Architecture — la couche UI (officiel)
+              Architecture - la couche UI (officiel)
             </a>
           </div>
           <div class="jalon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <p><strong>Jalon 4 —</strong> ton compteur, ton panier ou ton thème fonctionnent avec un gestionnaire d'état, <strong>pas</strong> avec des <code>setState</code> éparpillés. Tu sais expliquer le flux de données dans ta tête.</p>
+            <p><strong>Jalon 4 -</strong> ton compteur, ton panier ou ton thème fonctionnent avec un gestionnaire d'état, <strong>pas</strong> avec des <code>setState</code> éparpillés. Tu sais expliquer le flux de données dans ta tête.</p>
           </div>
         </div>
       </li>
@@ -748,7 +748,7 @@
       <li class="reveal">
         <div class="step">
           <div class="step-head">
-            <h3>Étape 5 — Les données : réseau et stockage</h3>
+            <h3>Étape 5 - Les données : réseau et stockage</h3>
             <span class="chip">~30 h</span>
           </div>
           <ul class="goals">
@@ -766,20 +766,20 @@
             </a>
             <a href="https://pub.dev/packages/dio" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Dio — client HTTP
+              Dio - client HTTP
             </a>
             <a href="https://pub.dev/packages/retrofit" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Retrofit — API typée
+              Retrofit - API typée
             </a>
             <a href="https://pub.dev/packages/sqflite" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
-              Sqflite — SQLite
+              Sqflite - SQLite
             </a>
           </div>
           <div class="jalon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <p><strong>Jalon 5 —</strong> ton app affiche une liste de données venant d'une vraie API, avec un état de chargement, une gestion d'erreur propre et un cache local qui fonctionne hors ligne.</p>
+            <p><strong>Jalon 5 -</strong> ton app affiche une liste de données venant d'une vraie API, avec un état de chargement, une gestion d'erreur propre et un cache local qui fonctionne hors ligne.</p>
           </div>
         </div>
       </li>
@@ -788,7 +788,7 @@
       <li class="reveal">
         <div class="step">
           <div class="step-head">
-            <h3>Étape 6 — La qualité : tests et performance</h3>
+            <h3>Étape 6 - La qualité : tests et performance</h3>
             <span class="chip">~20 h</span>
           </div>
           <ul class="goals">
@@ -819,7 +819,7 @@
           </div>
           <div class="jalon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <p><strong>Jalon 6 —</strong> un <code>flutter test</code> qui passe au vert, un profil DevTools qui montre 60 fps constants, et une animation <code>Hero</code> entre deux écrans.</p>
+            <p><strong>Jalon 6 -</strong> un <code>flutter test</code> qui passe au vert, un profil DevTools qui montre 60 fps constants, et une animation <code>Hero</code> entre deux écrans.</p>
           </div>
         </div>
       </li>
@@ -828,12 +828,12 @@
       <li class="reveal">
         <div class="step">
           <div class="step-head">
-            <h3>Étape 7 — Architecture et mise en production</h3>
+            <h3>Étape 7 - Architecture et mise en production</h3>
             <span class="chip">~25 h</span>
           </div>
           <ul class="goals">
             <li>Structurer en couches : <strong>presentation</strong> / <strong>domain</strong> / <strong>data</strong>.</li>
-            <li>Séparer la logique métier des widgets — la règle qui fait tenir une app à 50 000 lignes.</li>
+            <li>Séparer la logique métier des widgets - la règle qui fait tenir une app à 50 000 lignes.</li>
             <li>Gestion de la taille d'écran, du mode sombre, de l'internationalisation.</li>
             <li>Build de production : <code>flutter build apk</code>, <code>appbundle</code>, <code>ipa</code>, <code>web</code>.</li>
             <li>CI/CD, signature, stores (Play Store, App Store).</li>
@@ -854,12 +854,12 @@
             </a>
             <a href="https://github.com/mohameden19961/flutter-cours-complet-fr" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-              Cours Flutter FR — 12 chapitres <span class="tag">GitHub</span>
+              Cours Flutter FR - 12 chapitres <span class="tag">GitHub</span>
             </a>
           </div>
           <div class="jalon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <p><strong>Jalon 7 —</strong> une app publiée sur le Play Store (ou prête à l'être), avec une architecture en couches, des tests, et un <code>README</code> qui explique comment la lancer.</p>
+            <p><strong>Jalon 7 -</strong> une app publiée sur le Play Store (ou prête à l'être), avec une architecture en couches, des tests, et un <code>README</code> qui explique comment la lancer.</p>
           </div>
         </div>
       </li>
@@ -867,7 +867,7 @@
     </ol>
   </section>
 
-  <!-- ================= 05 — DART OU FLUTTER ? ================= -->
+  <!-- ================= 05 - DART OU FLUTTER ? ================= -->
   <section id="dart-ou-flutter">
     <div class="sec-head reveal"><span class="num">05</span><h2>Dart d'abord, ou Flutter d'abord ?</h2></div>
     <p class="sec-sub reveal">
@@ -913,7 +913,7 @@
     </div>
   </section>
 
-  <!-- ================= 06 — GESTION D'ÉTAT ================= -->
+  <!-- ================= 06 - GESTION D'ÉTAT ================= -->
   <section id="gestion-etat">
     <div class="sec-head reveal"><span class="num">06</span><h2>Choisir son gestionnaire d'état</h2></div>
     <p class="sec-sub reveal">
@@ -948,17 +948,17 @@
     </div>
   </section>
 
-  <!-- ================= 07 — PROJETS ================= -->
+  <!-- ================= 07 - PROJETS ================= -->
   <section id="projets">
     <div class="sec-head reveal"><span class="num">07</span><h2>Les projets fil rouge</h2></div>
     <p class="sec-sub reveal">
-      Un seul projet que tu fais grossir, étape par étape. C'est ce qui fait retenir —
+      Un seul projet que tu fais grossir, étape par étape. C'est ce qui fait retenir -
       pas une nouvelle app à chaque tutoriel.
     </p>
 
     <div class="proj">
       <div class="proj-card reveal">
-        <span class="n">Étapes 1 – 2</span>
+        <span class="n">Étapes 1 - 2</span>
         <h4>Compteur &amp; fiche produit</h4>
         <p>Premier <code>StatefulWidget</code>, premier <code>setState</code>, premier <code>const</code>. Tu poses les bases.</p>
       </div>
@@ -990,10 +990,10 @@
     </div>
   </section>
 
-  <!-- ================= 08 — PIÈGES ================= -->
+  <!-- ================= 08 - PIÈGES ================= -->
   <section id="pieges">
     <div class="sec-head reveal"><span class="num">08</span><h2>Les six pièges du débutant</h2></div>
-    <p class="sec-sub reveal">Ce sont les erreurs qui reviennent le plus souvent — et qui coûtent le plus de temps.</p>
+    <p class="sec-sub reveal">Ce sont les erreurs qui reviennent le plus souvent - et qui coûtent le plus de temps.</p>
 
     <div class="pit-grid">
       <div class="pit reveal">
@@ -1069,7 +1069,7 @@ flutter --version</pre>
         <dt>Structure lib/</dt>
         <dd><code>lib/main.dart</code> (point d'entrée) · <code>lib/models/</code> · <code>lib/views/</code> · <code>lib/widgets/</code> · <code>lib/services/</code> · <code>lib/providers/</code></dd>
         <dt>pubspec.yaml</dt>
-        <dd>Le manifeste : nom, version, assets, dépendances. <code>flutter pub add</code> l'édite tout seul — ne le modifie pas à la main pendant que le build tourne.</dd>
+        <dd>Le manifeste : nom, version, assets, dépendances. <code>flutter pub add</code> l'édite tout seul - ne le modifie pas à la main pendant que le build tourne.</dd>
         <dt>Assets</dt>
         <dd>Déclarés dans <code>pubspec.yaml</code> sous <code>flutter: assets:</code>, puis chargés avec <code>rootBundle</code> ou <code>Image.asset</code></dd>
         <dt>Android / iOS</dt>
@@ -1106,13 +1106,13 @@ flutter --version</pre>
   </section>
 
   <footer>
-    <strong>Sources vérifiées</strong> — docs.flutter.dev (documentation officielle, reflète la version 3.47),
+    <strong>Sources vérifiées</strong> - docs.flutter.dev (documentation officielle, reflète la version 3.47),
     dart.dev (langage et blogs de version), flutterreleases.com (historique des versions),
     pub.dev (registre de paquets), riverpod.dev et bloclibrary.dev (documentations des gestionnaires d'état).
     <ul>
       <li>Version de référence : <strong>Flutter 3.47.8</strong> (stable, 23 octobre 2026) embarquant <strong>Dart 3.13.7</strong>.</li>
       <li>Prochaines versions prévues : Flutter 3.50 (novembre 2026), puis la série Dart 3.14.</li>
-      <li>Les playlists YouTube peuvent être déplacées par leur auteur — le lien de la playlist reste le point d'entrée fiable.</li>
+      <li>Les playlists YouTube peuvent être déplacées par leur auteur - le lien de la playlist reste le point d'entrée fiable.</li>
       <li>Les versions des paquets citées (Provider 6.1.5, Riverpod 3.3.1, flutter_bloc 9.1.1) sont celles relevées en octobre 2026.</li>
     </ul>
   </footer>
